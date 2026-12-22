@@ -74,7 +74,6 @@ rtl/
 sim/
   tb_aes128.v            Functional testbench (FIPS-197 known-answer test)
   tb_scan_attack.v       Attack testbench: run, then shift the scan chain out to scanout.txt
-  clkbuf_stub.v          Minimal CLKBUF_X1 model (needed if your Nangate sim lib omits it)
 dft/
   dc_nangate.tcl         Synthesis script (Nangate 45 nm)
   constraints_nangate.sdc
@@ -103,7 +102,8 @@ Verilog sim models) is required but **not included** — it is a third-party lib
    netlist (`aes128_scan.v`) and `results/scan_cells_report.txt`.
 4. **ATPG** (optional, for coverage) — `tessent -shell -dofile dft/ATPG_Script.do`.
 5. **Attack simulation** — compile the Nangate sim models + `aes128_scan.v` +
-   `sim/tb_scan_attack.v` in Questa and run; it writes `scanout.txt`.
+   `sim/tb_scan_attack.v` in Questa and run; it writes `scanout.txt`. (If your Nangate
+   sim library lacks `CLKBUF_X1`, add a one-line buffer model for it.)
 6. **Recover the key** — place `scanout.txt` and `scan_cells_report.txt` next to the
    script and run:
    ```
