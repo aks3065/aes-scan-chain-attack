@@ -1,0 +1,24 @@
+           Statistics Report          
+            Stuck-at Faults           
+--------------------------------------
+Fault Classes               #faults   
+                            (total)   
+----------------------  --------------
+  FU (full)                  75880    
+  --------------------  --------------
+  DS (det_simulation)   73814 (97.28%)
+  DI (det_implication)   1851 ( 2.44%)
+  UU (unused)             212 ( 0.28%)
+  RE (redundant)            3 ( 0.00%)
+--------------------------------------
+Coverage                              
+  --------------------                
+  test_coverage               100.00% 
+  fault_coverage               99.72% 
+  atpg_effectiveness          100.00% 
+--------------------------------------
+#test_patterns                    317 
+#simulated_patterns               320 
+CPU_time (secs)                  41.4 
+--------------------------------------
+

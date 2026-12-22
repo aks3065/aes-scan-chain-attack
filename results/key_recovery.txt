@@ -1,0 +1,16 @@
+Parsed 262 scan cells from scan_cells_report.txt
+Read 280 captured bits from scanout.txt
+============================================================
+Recovered round-key register (rkey_reg):
+  0x000102030405060708090a0b0c0d0e0f
+Known loaded key:
+  0x000102030405060708090a0b0c0d0e0f
+
+>>> KEY RECOVERED - matches the loaded key. <<<
+>>> The scan chain leaks the AES key: BREAKABLE. <<<
+
+Cross-check of the other registers at capture:
+  state_reg = 0x00102030405060708090a0b0c0d0e0f0  (expect 0x00102030405060708090a0b0c0d0e0f0) OK
+  round_reg = 1  (expect 1) OK
+Chain alignment: reverse=False hypothesis=B offset=0
+============================================================

@@ -1,0 +1,31 @@
+# Simulation / tool outputs
+work/
+*.wlf
+transcript
+vsim.wlf
+modelsim.ini
+*.vstf
+
+# Synthesis / DFT generated files (regenerate from scripts)
+*_netlist.v
+*_scan.v
+tsdb_outdir/
+*.svf
+*.mr
+*.pvl
+command.log
+*.log
+alib*/
+
+# Captured scan dump (regenerate by simulation)
+scanout.txt
+
+# Third-party libraries (NOT redistributed here)
+*.db
+*.tcelllib
+nand.v
+NangateOpenCellLibrary*
+
+# OS / editor
+.DS_Store
+*.swp
